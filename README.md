@@ -69,8 +69,7 @@ The results of the research will be important for the social sciences in the stu
 
 We intend to continue our work in this field by expanding the consortium and participating in national and EU-level funding calls.
 
-SICRIS (Slovenian Current Research Information System) Page: https://cris.cobiss.net/ecris/si/en/project/20033
-You can find more information about the MIG@B Project here: https://dk.um.si/Dokument.php?id=199813&lang=eng
+SICRIS (Slovenian Current Research Information System) page of the MIG@B Project: https://cris.cobiss.net/ecris/si/en/project/20033
 
 <h2>ACKNOWLEDGEMENTS</h2>
 The work was supported by the Slovenian Research and Innovation Agency [Research program No. P1-0383, Complex networks and research projects J5-4585: “MIG@B, Modelling of international migrant flows in the Balkans” and J7-3156: “Synergistic Integration of Quantitative Sociology and STEM fields to resolve Critical Social Dilemma: the Cases of Vaccination, Migration, and Corruption”].
