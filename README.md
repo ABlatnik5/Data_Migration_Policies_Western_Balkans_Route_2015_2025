@@ -43,7 +43,7 @@ The file contains multiple worksheets: Sources, Croatia_Policies, Croatia_Rating
 
 <b>Western_Balkan_Tables</b>: The worksheet contains aggregated tables derived from the consolidated policy database. These tables support the comparative analysis of migration policy evolution across the countries included in the study and provide the underlying calculations for regional-level comparisons and visualizations presented in the article.
 
-<b>Variables</b>: Contains the additional country-level variables used to examine the broader context in which migration policies developed. These variables are used in conjunction with the policy-rating data to explore the relationship between migration policy development and relevant political, social, economic, institutional, and migration-related conditions. The indexes that were examined are as follows::
+<b>Variables</b>: Contains the additional country-level variables used to examine the broader context in which migration policies developed. These variables are used in conjunction with the policy-rating data to explore the relationship between migration policy development and relevant political, social, economic, institutional, and migration-related conditions. The indexes that were examined are as follows:
 <ul>
   <li>Human Freedom Index (source: https://www.fraserinstitute.org/studies/human-freedom-index-2024)</li>
   <li>Civil Society Participation Index (source: https://www.theglobaleconomy.com/rankings/civil_society_participation_index/)</li>
