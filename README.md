@@ -48,6 +48,29 @@ The file contains multiple worksheets: Sources, Croatia_Policies, Croatia_Rating
 <b>Variables_Graphs</b>: WIP
 
 <h2>ABOUT MIG@B PROJECT</h2>
+Political developments in the European Union since 2015 have been marked by the refugee or migration crisis. A defining characteristic of migration flows into the EU since 2015 has been their unpredictability. With the emergence of the so-called Balkan Route and the arrival of larger numbers of migrants, the countries between Greece and Austria were the first to encounter these flows, and they were prepared to varying degrees. Since mid-2015, the countries along the Balkan Route have frequently changed their approaches and measures, as well as amended regulations and legislation governing the treatment of migrants.
+The uncoordinated and inadequate responses of individual countries and EU institutions have led to situations in which public safety, as well as the health of migrants and local populations, has been or continues to be at risk. Insufficient and delayed communication with the public has contributed to growing dissatisfaction among parts of the population regarding the arrival of migrants, an increase in hate speech, and greater support for far-right political parties and movements.
+
+Modelling the dynamics of migration flows in the EU and its surrounding region in a way that enables an understanding of the processes underlying the emergence of new migration routes, potential humanitarian crises, and other unforeseen phenomena requires a broad approach. This approach should integrate all relevant factors influencing route selection, as well as multiple modelling methods capable of representing migration flows.
+
+The aim of the research is to develop a model that will enable researchers and stakeholders involved in migration management to understand the processes underlying migration flows and to identify potential new phenomena in migration dynamics, as well as new theories of migration relevant to understanding the current refugee or migration crisis in the EU.
+
+Research has made it possible to identify several rules that influence individuals' decisions regarding migration and the selection of destination countries. Based on these rules, the history of changes in migration policies and measures implemented by countries along migration routes, and the economic and political conditions in countries of origin and destination, an innovative and original model will be developed to simulate migration flows in the EU and its surrounding region and to anticipate the effects of potential measures and policy changes in the field of migration.
+
+The model will take into account the influence of conditions in countries of origin, transit, and destination; the influence of geographical and political borders; and the influence of migration and asylum policies on the formation of migration routes and migration flows.
+
+The developed model will facilitate an understanding of the dynamics of migration flows and, within the social sciences, enable the development of new theories. It will also represent a good practice in the integration of different modelling methods, thereby encouraging the development of multi-method simulation models in other problem domains.
+The originality and innovativeness of the proposed simulation model stem from the integration of multiple modelling methodologies. This enables fine-grained modelling of migration processes within a real-world geopolitical environment, as well as the modelling of emergent phenomena using an agent-based methodology. This facilitates an understanding of migration dynamics under turbulent geopolitical conditions and enables the anticipation of relevant new phenomena and regularities in migration flows.
+
+The simulation model represents a new and original contribution to science in the social sciences, both in the field of migration-flow research and in the fields of information studies, logistics, and cybernetics, as well as systems modelling and simulation.
+
+The migration crisis in the EU and the inadequate response of the EU and its Member States have contributed to a decline in political stability within the EU. Consequently, the study of migration flows and the development of models to support decision-making in migration management and the treatment of migrants constitute a relevant field of research, with research in this area having a significant potential impact.
+
+The results of the research will be important for the social sciences in the study of migration, as well as for institutions and organisations that will be able to use our model as a decision-support tool in different scenarios of future developments and in the preparation of strategies, policies, and measures for managing migration flows under changing geopolitical conditions.
+
+We intend to continue our work in this field by expanding the consortium and participating in national and EU-level funding calls.
+
+
 You can find more information about the MIG@B Project here: https://dk.um.si/Dokument.php?id=199813&lang=eng
 
 <h2>ACKNOWLEDGEMENTS</h2>
