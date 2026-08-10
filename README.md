@@ -69,7 +69,7 @@ The results of the research will be important for the social sciences in the stu
 
 We intend to continue our work in this field by expanding the consortium and participating in national and EU-level funding calls.
 
-
+SICRIS (Slovenian Current Research Information System) Page: https://cris.cobiss.net/ecris/si/en/project/20033
 You can find more information about the MIG@B Project here: https://dk.um.si/Dokument.php?id=199813&lang=eng
 
 <h2>ACKNOWLEDGEMENTS</h2>
