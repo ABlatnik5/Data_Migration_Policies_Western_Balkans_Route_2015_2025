@@ -41,9 +41,9 @@ The file contains multiple worksheets: Sources, Croatia_Policies, Croatia_Rating
 
 <b>Western_Balkan_Rating:</b> All policies, decisions, and events consolidated into a single table. (table: Western_Balkans_Policies).
 
-<b>Western_Balkan_Tables</b>: WIP
+<b>Western_Balkan_Tables</b>: The worksheet contains aggregated tables derived from the consolidated policy database. These tables support the comparative analysis of migration policy evolution across the countries included in the study and provide the underlying calculations for regional-level comparisons and visualizations presented in the article.
 
-<b>Variables</b>: WIP
+<b>Variables</b>: Contains the additional country-level variables used to examine the broader context in which migration policies developed. These variables are used in conjunction with the policy-rating data to explore the relationship between migration policy development and relevant political, social, economic, institutional, and migration-related conditions.
 
 <b>Variables_Graphs</b>: WIP
 
