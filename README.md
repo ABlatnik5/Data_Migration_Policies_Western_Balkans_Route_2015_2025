@@ -43,9 +43,20 @@ The file contains multiple worksheets: Sources, Croatia_Policies, Croatia_Rating
 
 <b>Western_Balkan_Tables</b>: The worksheet contains aggregated tables derived from the consolidated policy database. These tables support the comparative analysis of migration policy evolution across the countries included in the study and provide the underlying calculations for regional-level comparisons and visualizations presented in the article.
 
-<b>Variables</b>: Contains the additional country-level variables used to examine the broader context in which migration policies developed. These variables are used in conjunction with the policy-rating data to explore the relationship between migration policy development and relevant political, social, economic, institutional, and migration-related conditions.
+<b>Variables</b>: Contains the additional country-level variables used to examine the broader context in which migration policies developed. These variables are used in conjunction with the policy-rating data to explore the relationship between migration policy development and relevant political, social, economic, institutional, and migration-related conditions. The indexes that were examined are as follows::
+<ul>
+  <li>Human Freedom Index (source: https://www.fraserinstitute.org/studies/human-freedom-index-2024)</li>
+  <li>Civil Society Participation Index (source: https://www.theglobaleconomy.com/rankings/civil_society_participation_index/)</li>
+  <li>Political Stability Index (source: https://databank.worldbank.org/SAARC-Country-Political-Stability-Index/id/6282cd19)</li>
+  <li>Academic Freedom Index (source: https://www.theglobaleconomy.com/rankings/academic_freedom_index/)</li>
+  <li>Economic Freedom Index (source: https://www.heritage.org/index/pages/all-country-scores)</li>
+  <li>Democracy Index (source: https://ourworldindata.org/grapher/democracy-index-eiu)</li>
+  <li>Electoral Democracy Index (source: https://ourworldindata.org/grapher/democracy-index-eiu)</li>
+  <li>Liberal Democracy Index (source: https://ourworldindata.org/grapher/democracy-index-eiu)</li>
+  <li>RSF Press Freedom Index (source: https://rsf.org/en/index?year=2025)</li>
+</ul>
 
-<b>Variables_Graphs</b>: WIP
+<b>Variables_Graphs</b>: Contains a table for each country with normalized index values. The indexes used for comparison are the Human Freedom Index, Civil Society Participation Index, Political Stability Index, Academic Freedom Index, Economic Freedom Index, and Liberal Democracy Index. The worksheet also contains graphs showing the selected indexes alongside the policy rating over the period from 2015 to 2025. These graphs are intended to facilitate comparisons between the examined indexes and the policy rating over time for each country.
 
 <h2>ABOUT MIG@B PROJECT</h2>
 Political developments in the European Union since 2015 have been marked by the refugee or migration crisis. A defining characteristic of migration flows into the EU since 2015 has been their unpredictability. With the emergence of the so-called Balkan Route and the arrival of larger numbers of migrants, the countries between Greece and Austria were the first to encounter these flows, and they were prepared to varying degrees. Since mid-2015, the countries along the Balkan Route have frequently changed their approaches and measures, as well as amended regulations and legislation governing the treatment of migrants. The uncoordinated and inadequate responses of individual countries and EU institutions have led to situations in which public safety, as well as the health of migrants and local populations, has been or continues to be at risk. Insufficient and delayed communication with the public has contributed to growing dissatisfaction among parts of the population regarding the arrival of migrants, an increase in hate speech, and greater support for far-right political parties and movements. <br/><br/>
